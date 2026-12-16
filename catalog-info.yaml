@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: stream-chat-react
+  description: "React Chat Components"
+  annotations:
+    github.com/project-slug: blavity/stream-chat-react
+spec:
+  type: service
+  lifecycle: production
+  owner: engineering
